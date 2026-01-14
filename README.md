@@ -1,0 +1,2 @@
+# Minezada
+Server Dedicado minezada
